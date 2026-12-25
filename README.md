@@ -2,7 +2,7 @@
 
 **Вамбриков Никита Сергеевич, группа М05-602Б**
 
-- Адаптер: [adapter/](adapter) (QLoRA, r=8, все линейные слои)
+- Адаптер: [adapter.zip](https://github.com/Yourkrash/hw03-lora-tools/releases/download/v1.0/adapter.zip) (QLoRA, r=8, все линейные слои), копия в папке [adapter/](adapter)
 - Отчёт: [report.md](report.md)
 - Таблица вариантов: [experiments.csv](experiments.csv)
 
